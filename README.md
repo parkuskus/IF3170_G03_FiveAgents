@@ -95,4 +95,8 @@ The final report PDF is available at [IF3170_G11_ThreeAgents.pdf](docs/laporan-a
 
 | Name | Student ID |
 | --- | ---: |
-| _(tambahkan anggota)_ | - |
+| Kevin Wirya Valerian | 13524019 |
+| Vincent Rionarlie | 13524031 |
+| Emilio Justin | 13524043 |
+| Arina Azka | 13524049 |
+| Muhammad Aufar Rizqi Kusuma | 13524061 |
